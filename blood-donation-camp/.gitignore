@@ -1,0 +1,17 @@
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local settings and secrets (if you add a config file later)
+config.php
+.env
+
+# Never commit real donor data: exports with data, backups
+database/backup*.sql
+database/*-data*.sql
+*.sql.gz
