@@ -67,8 +67,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['Register'])) {
         exit();
     }
 
-    error_log(mysqli_stmt_error($stmt));
+    $err = mysqli_stmt_error($stmt);
     mysqli_stmt_close($stmt);
     mysqli_close($conn);
+    error_log($err);
     echo "Registration failed. Please try again.";
 }
